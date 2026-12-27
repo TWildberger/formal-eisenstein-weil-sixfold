@@ -1,0 +1,17 @@
+name = "formal_eisenstein_weil_sixfold"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution", "Audit"]
+packages = []
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Audit"

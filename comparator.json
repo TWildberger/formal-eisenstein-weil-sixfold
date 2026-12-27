@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EisensteinWeilSixfoldSpec.plucker6_dim_924_and_plucker2_dim_66",
+    "EisensteinWeilSixfoldSpec.eisenstein_cm_order3_and_scaled_complex_structure_sq_neg3",
+    "EisensteinWeilSixfoldSpec.weil6_primitive_unimodular_saturation_and_dual_metrics",
+    "EisensteinWeilSixfoldSpec.weil6_hodge_33_and_wave18_t6_negation_failure",
+    "EisensteinWeilSixfoldSpec.gram_and_cup_isometries_and_euclidean_dot_failure",
+    "EisensteinWeilSixfoldSpec.ns_eisenstein_rank18_saturated_integral_basis",
+    "EisensteinWeilSixfoldSpec.universal_dual_metric_divisor_triple_orthogonality",
+    "EisensteinWeilSixfoldSpec.split_cm_divisor_and_t6_fixed_non_orthogonality_counterwitness",
+    "EisensteinWeilSixfoldSpec.eisenstein_matrix_and_216_unit_graph_threefolds_are_hodge_33",
+    "EisensteinWeilSixfoldSpec.signed_eisenstein_graph_polarization_realizes_8_wA_and_8_wB",
+    "EisensteinWeilSixfoldSpec.modular_dual_functional_integral_nonsaturation",
+    "EisensteinWeilSixfoldSpec.mutant_signatures_5_1_and_4_2_fail_hodge_3_3_rejected",
+    "EisensteinWeilSixfoldSpec.mutant_t6_invariance_or_dropping_cm_fails_orthogonality_rejected"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound"
+  ]
+}
